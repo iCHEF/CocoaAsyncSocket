@@ -12,24 +12,17 @@ Install using [CocoaPods](http://cocoapods.org) by adding this line to your Podf
 
 ````ruby
 use_frameworks! # Add this if you are targeting iOS 8+ or using Swift
-pod 'CocoaAsyncSocket'  
+pod 'CocoaAsyncSocket', :git => 'https://github.com/iCHEF/CocoaAsyncSocket.git'
 ````
 
-#### Carthage
+#### Swift Package Manager
 
-CocoaAsyncSocket is [Carthage](https://github.com/Carthage/Carthage) compatible. To include it add the following line to your `Cartfile`
-
-```bash
-github "robbiehanson/CocoaAsyncSocket" "master"
+Simply add the package dependency to your Package.swift and depend on "CocoaAsyncSocket" in the necessary targets:
+```swift
+dependencies: [
+    .package(url: "https://github.com/robbiehanson/CocoaAsyncSocket", from: "7.6.3")
+]
 ```
-
-The project is currently configured to build for **iOS**, **tvOS** and **Mac**.  After building with carthage the resultant frameworks will be stored in:
-
-* `Carthage/Build/iOS/CocoaAsyncSocket.framework`
-* `Carthage/Build/tvOS/CocoaAsyncSocket.framework`
-* `Carthage/Build/Mac/CocoaAsyncSocket.framework`
-
-Select the correct framework(s) and drag it into your project.
 
 #### Manual
 
